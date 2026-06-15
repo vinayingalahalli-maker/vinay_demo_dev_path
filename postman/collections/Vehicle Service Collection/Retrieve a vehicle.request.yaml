@@ -1,4 +1,5 @@
 $kind: http-request
+name: Retrieve a vehicle
 description: |-
   Retrieves a single vehicle record by its unique identifier.
 

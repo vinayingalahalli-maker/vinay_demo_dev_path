@@ -1,5 +1,5 @@
 name: Local Mock Environment
 values:
   - key: baseUrl
-    value: ''
+    value: 'http://localhost:4500'
 color: 180

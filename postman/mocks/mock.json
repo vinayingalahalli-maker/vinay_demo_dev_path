@@ -1,0 +1,14 @@
+{
+  "id": "019ec9d2-81a9-7111-8229-b7ebcf661257",
+  "version": 1,
+  "name": "Vehicle Service Digital Twin",
+  "slug": "vehicle-service",
+  "protocol": "http",
+  "port": 4500,
+  "mockSrc": "./mock.js",
+  "autoRestartOnChange": true,
+  "logging": {
+    "level": "verbose",
+    "showBody": true
+  }
+}
