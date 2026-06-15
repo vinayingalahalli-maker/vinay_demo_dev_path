@@ -1,0 +1,40 @@
+$kind: http-request
+description: |-
+  Permanently deletes a vehicle record from the system.
+
+  **Path Parameters**
+  | Parameter | Type | Description |
+  |-----------|------|-------------|
+  | id | string | The unique ID of the vehicle to delete |
+
+  **Headers**
+  | Key | Value |
+  |-----|-------|
+  | Accept | application/json |
+
+  **Responses**
+  | Status | Description |
+  |--------|-------------|
+  | 200 OK | Vehicle successfully deleted. |
+  | 404 Not Found | No vehicle found with the specified ID. |
+url: "{{baseUrl}}/vehicles/:id"
+method: DELETE
+headers:
+  Accept: application/json
+pathVariables:
+  - key: id
+    value: ""
+    $type: |-
+      {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "value"
+        ]
+      }
+examples: ./.resources/Delete a vehicle.resources/examples
+order: 4000

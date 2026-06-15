@@ -1,0 +1,40 @@
+$kind: http-request
+description: |-
+  Retrieves a single vehicle record by its unique identifier.
+
+  **Path Parameters**
+  | Parameter | Type | Description |
+  |-----------|------|-------------|
+  | id | string | The unique ID of the vehicle to retrieve |
+
+  **Headers**
+  | Key | Value |
+  |-----|-------|
+  | Accept | application/json |
+
+  **Responses**
+  | Status | Description |
+  |--------|-------------|
+  | 200 OK | Returns the vehicle object matching the given ID. |
+  | 404 Not Found | No vehicle found with the specified ID. |
+url: "{{baseUrl}}/vehicles/:id"
+method: GET
+headers:
+  Accept: application/json
+pathVariables:
+  - key: id
+    value: ""
+    $type: |-
+      {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "value"
+        ]
+      }
+examples: ./.resources/Retrieve a vehicle.resources/examples
+order: 2000
