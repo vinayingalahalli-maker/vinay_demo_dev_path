@@ -1,0 +1,63 @@
+$kind: http-request
+description: |-
+  Partially updates an existing vehicle record. Only the fields provided in the request body will be updated.
+
+  **Path Parameters**
+  | Parameter | Type | Description |
+  |-----------|------|-------------|
+  | id | string | The unique ID of the vehicle to update |
+
+  **Headers**
+  | Key | Value |
+  |-----|-------|
+  | Content-Type | application/json |
+  | Accept | application/json |
+
+  **Request Body (JSON)**
+
+  Send only the fields you wish to update. All fields are optional.
+
+  | Field | Type | Description |
+  |-------|------|-------------|
+  | nickName | string | A friendly name for the vehicle |
+  | vin | string | Vehicle Identification Number (17 characters) |
+  | make | string | Manufacturer of the vehicle |
+  | model | string | Model name of the vehicle |
+  | year | string | Model year of the vehicle |
+  | miles | number | Current odometer reading in miles |
+
+  **Responses**
+  | Status | Description |
+  |--------|-------------|
+  | 200 OK | Vehicle successfully updated. Returns the updated vehicle object. |
+  | 400 Bad Request | Invalid fields in the request body. |
+  | 404 Not Found | No vehicle found with the specified ID. |
+url: "{{baseUrl}}/vehicles/:id"
+method: PATCH
+headers:
+  Content-Type: application/json
+  Accept: application/json
+pathVariables:
+  - key: id
+    value: ""
+    $type: |-
+      {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "value"
+        ]
+      }
+body:
+  type: json
+  content: "{}"
+  $type: |-
+    {
+      "type": "object"
+    }
+examples: ./.resources/Update a collection.resources/examples
+order: 3000

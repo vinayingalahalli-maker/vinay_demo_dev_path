@@ -1,0 +1,23 @@
+{
+  "entityId": "30c6aA6fFa6AB14f9dEeA413",
+  "entityType": "collections",
+  "buildId": 11205,
+  "createdAt": "2026-06-15T06:01:16.196Z",
+  "downloads": [
+    {
+      "language": "typescript",
+      "status": "success",
+      "createdAt": "2026-06-15T06:01:16.206Z",
+      "link": "https://us-prod-sdk-gen-api-code-gen-uploads.s3.us-east-1.amazonaws.com/a5703b36-861f-44db-a03f-64d3d33d770b/vehicle-service-collection-sdk-typescript-1.0.0.zip?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=ASIAZI2LJBU7I67D6P4J%2F20260615%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20260615T060127Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjEI7%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLWVhc3QtMSJHMEUCIGGfAWj2sRWzOy6cvcAgFoLvNYGDncw46TxEX09UdZMeAiEAz2jN7OWRruBZbc26sghAhVR0ux34PnePiZoRospDsyEqkwUIVhAAGgw2Mzc0MjM2NTIxNTgiDP6z9IdSQE2eS%2FFdWSrwBPOlXl1%2BDG%2FK%2ByF7lCQRhTzjigygfuUFfGgMtAnnuj83KuIG9N5irnm4QMJb5VPpyUzF5syMBsEWIjoGBPLoces5j0RU%2BOpFq1JU6B5tQr%2BvP4cRGGRtqLr84BzjIuneCU9Td68XrVPBPweWG0Y%2FknczvOc97p2QE1PMfB102TQO5PyK4G52zBfx3PyY0VWSbldC%2FRZBTtoIIFh4QC0KAyDCFwgHW5uZJtI6jtoQqbHtqbSQevfyFw3hmIoz211GEOsgz%2F6SkBQoXZkOfbyq%2FQKyJGq62E7yLN96UZgo2izUM%2F55mPc9AQMqJOvKRZHjnoSo5RWgKEjOTkJ%2B55L3cUgjwJ%2BfLmZwsUue1AAK%2BImDGm5rdzQY3VKjgl15Rky2hqkuyqKEueA4TN9Llxk%2BRPgT3edM6kMjDH5fg34zUslnfSEf6VQ%2FpisuCmDsfWnAhXgkPBtCsQfzF%2Fyby18idFtp0ZjA8VL9VaJslzs8ElHhfpA8zFtbYgcrq2iBJOVOxFL9JydpSFc1YR58GXuiy%2BeJG63X5qfWSMQTyyZ2%2F%2BuNY%2FWhXVQbgETC0cD9OaHfvbVZ6es7yUQchkWMbH42DBIzft%2BmvF%2FIEBlsZkbd4V553K86H2T0i8V3aPyvcrm3lbDjrWLmuqmGH2CtkXY4zaAGOrLn4oHTkTPNW0C2om9Q6EI%2FPPmn8gglKP7C5c5P%2FxMOFayQ0Rzj7RN7zQhoiWCLAZmXxiD0DGaHz8stYNn7LzsE8udU6Cif3ZMH02TuyfJikdqYAiGCWFm7uQVi%2BW7jeWXSExsyP1I%2B4WwDeYWwxCCMxKuL7NKYNqS%2Bw4gEZTCLl77RBjqZAQJ6RCn2%2BQT6Yxt1Ac2iWPsOf7O2KU41LP1qE%2BBM9H1uTe84apvJZYnyAPmSk%2F3UgvP1rx1Fqbmr6BwR18IMsvsYRHCj8wuYq%2FgrI4yiL4%2FwLnbVSDVAkhpJiG%2FqW0UotWWX7tFLanw7EGIUBbeFJLYiZ5lHUI8q3mteMTu4Ntizow5J6jwAJ1jMMfPDLQlgn%2F4u1DYO3nDbIA%3D%3D&X-Amz-Signature=f63d37aa326360c66f4bc529311e122a55ae0d8d5bdeaa96a7c3339c9fcbd378&X-Amz-SignedHeaders=host&x-id=GetObject",
+      "contentHash": "eea178cf8154e0ce65bf93d3ce259b8fe0545555e72f1ad333dcc420c995685e"
+    },
+    {
+      "language": "java",
+      "status": "success",
+      "createdAt": "2026-06-15T06:01:16.205Z",
+      "link": "https://us-prod-sdk-gen-api-code-gen-uploads.s3.us-east-1.amazonaws.com/20488b77-db14-44d3-8ba9-bc7602e409f3/vehicle-service-collection-sdk-java-1.0.0.zip?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=ASIAZI2LJBU7I67D6P4J%2F20260615%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20260615T060127Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjEI7%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLWVhc3QtMSJHMEUCIGGfAWj2sRWzOy6cvcAgFoLvNYGDncw46TxEX09UdZMeAiEAz2jN7OWRruBZbc26sghAhVR0ux34PnePiZoRospDsyEqkwUIVhAAGgw2Mzc0MjM2NTIxNTgiDP6z9IdSQE2eS%2FFdWSrwBPOlXl1%2BDG%2FK%2ByF7lCQRhTzjigygfuUFfGgMtAnnuj83KuIG9N5irnm4QMJb5VPpyUzF5syMBsEWIjoGBPLoces5j0RU%2BOpFq1JU6B5tQr%2BvP4cRGGRtqLr84BzjIuneCU9Td68XrVPBPweWG0Y%2FknczvOc97p2QE1PMfB102TQO5PyK4G52zBfx3PyY0VWSbldC%2FRZBTtoIIFh4QC0KAyDCFwgHW5uZJtI6jtoQqbHtqbSQevfyFw3hmIoz211GEOsgz%2F6SkBQoXZkOfbyq%2FQKyJGq62E7yLN96UZgo2izUM%2F55mPc9AQMqJOvKRZHjnoSo5RWgKEjOTkJ%2B55L3cUgjwJ%2BfLmZwsUue1AAK%2BImDGm5rdzQY3VKjgl15Rky2hqkuyqKEueA4TN9Llxk%2BRPgT3edM6kMjDH5fg34zUslnfSEf6VQ%2FpisuCmDsfWnAhXgkPBtCsQfzF%2Fyby18idFtp0ZjA8VL9VaJslzs8ElHhfpA8zFtbYgcrq2iBJOVOxFL9JydpSFc1YR58GXuiy%2BeJG63X5qfWSMQTyyZ2%2F%2BuNY%2FWhXVQbgETC0cD9OaHfvbVZ6es7yUQchkWMbH42DBIzft%2BmvF%2FIEBlsZkbd4V553K86H2T0i8V3aPyvcrm3lbDjrWLmuqmGH2CtkXY4zaAGOrLn4oHTkTPNW0C2om9Q6EI%2FPPmn8gglKP7C5c5P%2FxMOFayQ0Rzj7RN7zQhoiWCLAZmXxiD0DGaHz8stYNn7LzsE8udU6Cif3ZMH02TuyfJikdqYAiGCWFm7uQVi%2BW7jeWXSExsyP1I%2B4WwDeYWwxCCMxKuL7NKYNqS%2Bw4gEZTCLl77RBjqZAQJ6RCn2%2BQT6Yxt1Ac2iWPsOf7O2KU41LP1qE%2BBM9H1uTe84apvJZYnyAPmSk%2F3UgvP1rx1Fqbmr6BwR18IMsvsYRHCj8wuYq%2FgrI4yiL4%2FwLnbVSDVAkhpJiG%2FqW0UotWWX7tFLanw7EGIUBbeFJLYiZ5lHUI8q3mteMTu4Ntizow5J6jwAJ1jMMfPDLQlgn%2F4u1DYO3nDbIA%3D%3D&X-Amz-Signature=501240c8d60f3923f41bbf80dd3dcc917a62ca8ba55d236a984cbcbdf725134a&X-Amz-SignedHeaders=host&x-id=GetObject",
+      "contentHash": "a8b7729c96e421c947721b54790a0b4dbfee00a51502cc85e36234ce7c3ce210"
+    }
+  ],
+  "sdkName": "vehicle-service-collection-sdk"
+}

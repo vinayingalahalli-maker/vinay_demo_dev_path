@@ -1,0 +1,17 @@
+workspace:
+  id: 0b8ceb13-c7f1-4d25-842e-35f76459d8b5
+
+# Each entry here maps a local resource to one or more corresponding objects in Postman Cloud
+
+cloudResources:
+  collections:
+    ../postman/collections/Vehicle Service Collection: 55876131-43ae58ab-568f-4ba1-b633-489a8babf881
+    ../postman/collections/Vehicle Service Collection - QA: 55876133-774c9a61-db26-4440-8b61-a69c419d5cf3
+  environments:
+    ../postman/environments/Mock Environment.environment.yaml: 55876133-c5ce4857-e508-4732-8e08-41acaaa35861
+  specs:
+    ../index.yaml: 9e8f3f63-6adb-4619-a6a9-c50066c5b80b
+
+localResources:
+  specs:
+    - ../index.yaml

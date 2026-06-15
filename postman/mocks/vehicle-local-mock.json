@@ -1,0 +1,15 @@
+{
+  "id": "019ec9ca-e3f3-7578-84a1-7fed71317a9d",
+  "version": 1,
+  "name": "Vehicle Local Mock",
+  "slug": "new-mock-c5f5b",
+  "isPrivate": false,
+  "protocol": "http",
+  "port": 4500,
+  "mockSrc": "./vehicle-local-mock.js",
+  "autoRestartOnChange": true,
+  "logging": {
+    "level": "verbose",
+    "showBody": true
+  }
+}

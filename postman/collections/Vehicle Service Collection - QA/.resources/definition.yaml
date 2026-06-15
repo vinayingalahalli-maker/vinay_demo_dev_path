@@ -1,0 +1,12 @@
+$kind: collection
+description: |-
+  This collection provides a set of RESTful API endpoints for managing vehicles. It covers the full lifecycle of a vehicle resource, including:
+
+  - **Create** – Add a new vehicle to the system (`POST /vehicles`)
+  - **Retrieve** – Fetch details of a specific vehicle by ID (`GET /vehicles/:id`)
+  - **Update** – Modify an existing vehicle's information (`PATCH /vehicles/:id`)
+  - **Delete** – Remove a vehicle from the system (`DELETE /vehicles/:id`)
+
+  All requests are authenticated using **JWT Bearer tokens** (HS256 algorithm), ensuring secure access to the API. Use the `{{baseUrl}}` variable to configure the target environment.
+variables:
+  baseUrl: "{{baseUrl}}"

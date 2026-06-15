@@ -1,0 +1,10 @@
+$kind: collection
+description: The Vehicle Service Collection provides a complete set of RESTful API endpoints for managing vehicles. It supports creating, retrieving, updating, and deleting vehicle records. All requests use `{{baseUrl}}` as the base URL and communicate using JSON.
+variables:
+  baseUrl: "{{baseUrl}}"
+auth:
+  - id: 946ca169-1e7e-4ab9-97a8-50eca07c6f28
+    type: apikey
+    name: apikey auth
+    credentials:
+      key: X-API-Key

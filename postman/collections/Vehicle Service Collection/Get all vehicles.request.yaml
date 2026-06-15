@@ -1,0 +1,20 @@
+$kind: http-request
+description: |-
+  Returns a list of all vehicle records stored in the system.
+
+  **Headers**
+  | Key | Value |
+  |-----|-------|
+  | Accept | application/json |
+
+  **Responses**
+  | Status | Description |
+  |--------|-------------|
+  | 200 OK | Returns an array of vehicle objects. |
+  | 204 No Content | No vehicles found in the system. |
+url: "{{baseUrl}}/vehicles"
+method: GET
+headers:
+  Accept: application/json
+examples: ./.resources/Get all vehicles.resources/examples
+order: 5000
